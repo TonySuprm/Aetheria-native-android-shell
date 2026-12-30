@@ -15,6 +15,8 @@ Aetheria ships clean without built-in scrapers. To add streaming sources, downlo
 - **Hardware-Accelerated ExoPlayer + LibVLC Engine**: Smooth playback for 4K/x265/HDR/HDR10/Dolby Vision streams and local Storage Access Framework (`content://`) files, with automatic Picture-in-Picture (PiP) and Samsung DeX support.
 - **Native Subtitle Characteristics & OpenSubtitles v3**: Preserves embedded subtitle fonts, colors, sizes, outlines, bitmap cues, and top/bottom positioning, plus configurable Typography & Sync controls.
 - **Chapter Markers & Skip Intro / Outro**: Random-access Matroska (MKV/WebM) and MP4 chapter parsing with timeline chapter ticks, active chapter drawer, `SKIP INTRO` / `SKIP OUTRO` prompt, and optional auto-skip.
+- **Kitsu Anime & Categorized Search (0.2.8)**: Preinstalled Kitsu Anime addon out of the box with separated **TMDB Results** (Movies / Series) on top and **Kitsu Anime Results** (Movies / Series) below.
+- **Dynamic Seasonal Anime & Full-Season Resolution (0.2.8)**: Auto-refreshing **Anime This Season** carousel, full-season deep linking for Season 3+ entries (with Kitsu / Jikan / AniList episode fallback), arc-aware Torrentio resolution (fixing Monogatari S3+), and English-only Donghua titles & logos.
 - **Local Files & Audio Library**: Matches local media and audio to posters, animated TMDB clearlogos, and cover art with persistent resume memory.
 
 ## License
